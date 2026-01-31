@@ -1,0 +1,30 @@
+.icon{
+    background-color: rgb(218, 213, 213);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;    
+    align-items: center;
+}
+.icon2{
+    background-color: #F2A922;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;    
+    align-items: center;
+}
+.icon3{
+    background-color: #49BBBD;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;    
+    align-items: center;
+}
+.icon4{
+    color: white;
+}

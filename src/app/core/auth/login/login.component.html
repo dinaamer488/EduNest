@@ -1,0 +1,23 @@
+<section class="w-[90%] mx-auto container my-5 shadow-xl h-[80vh] p-4">
+  <div class="flex w-full gap-[100px] items-center ">
+    <div class="left">
+      <img src="/assets/Rectangle 77 (3).png" alt="" class="w-[500px] h-full" />
+    </div>
+    <div class="right">
+      <p class="p text-center">Welcome To TOTC!</p>
+      <div class="bg-[#0099A7] flex justify-center w-[220px] items-center gap-4 rounded-2xl text-white px-5 mx-auto my-2 py-1">
+        <button routerLink="/login" routerLinkActive=" rounded-2xl bg-blue-400 px-5 py-1 ">Login</button>
+        <button routerLink="/register" routerLinkActive=" rounded-2xl bg-blue-400 px-5 py-1 ">Register</button>
+      </div>
+
+      <form class="bg-gray-100 p-6 rounded-lg shadow-md mt-4">
+        <app-input [inputLabel]="'Email'" [inputType]="'email'" [inputId]="'email'"></app-input>
+        <app-input
+          [inputLabel]="'Password'"
+          [inputType]="'password'"
+          [inputId]="'password'"
+        ></app-input>
+      </form>
+    </div>
+  </div>
+</section>

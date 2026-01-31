@@ -1,0 +1,39 @@
+<mat-toolbar class="flex flex-wrap justify-between items-center mb-[200px]">
+  <div>
+    <img src="/assets/Polygon 2 (1).png" alt="" class="relative" />
+    <p class="absolute top-6 left-[50px] text-[22px]">TOTC</p>
+  </div>
+
+  @if (isLoggedIn === true) {
+    <mat-list class="links">
+      <mat-list-item>
+        <a routerLink="/home" class="link">Home</a>
+      </mat-list-item>
+      <mat-list-item>
+        <a routerLink="/courses" class="link">Courses</a>
+      </mat-list-item>
+      <mat-list-item>
+        <a routerLink="/careers" class="link">Careers</a>
+      </mat-list-item>
+      <mat-list-item>
+        <a routerLink="/blog" class="link">Blog</a>
+      </mat-list-item>
+      <mat-list-item>
+        <a routerLink="/about" class="link">About Us</a>
+      </mat-list-item>
+       <mat-list-item>
+        <a routerLink="/membership" class="link">Membership</a>
+      </mat-list-item>
+    </mat-list>
+  }
+
+  @if (isLoggedIn === false) {
+    <div class="flex gap-4">
+      <button mat-flat-button color="primary" routerLink="/login">Login</button>
+
+      <button mat-raised-button color="accent" routerLink="/register">Register</button>
+    </div>
+  } @else {
+    <a href="">signout</a>
+  }
+</mat-toolbar>

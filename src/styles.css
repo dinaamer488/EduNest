@@ -1,1 +1,95 @@
 /* You can add global styles to this file, and also import other style files */
+@import 'tailwindcss';
+:root {
+  --font-primary: 'Poppins', sans-serif;
+  --font-secondary: 'Nunito Sans', sans-serif;
+  --fw-light: 400;
+  --fw-regular: 600;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fs-xs: 12px;
+  --fs-sm: 14px;
+  --fs-md: 16px;
+  --fs-lg: 20px;
+  --fs-lg2: 22px;
+  --fs-xl: 24px;
+  --fs-xl2: 30px;
+  --fs-2xl: 32px;
+  --fs-3xl: 40px;
+  --fs-4xl: 44px;
+  --fs-5xl: 54px;
+  --color-primary: '#0099A7';
+  --color-secondary: '#2F327D';
+  --color-third: '#696984';
+  
+}
+
+html,
+body {
+  height: 100%;
+}
+/* body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; } */
+
+
+
+
+
+.title {
+  font-family: var(--font-primary) !important;
+  font-size: var(--fs-4xl) !important;
+  font-weight: var(--fw-semibold) !important;
+}
+.subTitle {
+  font-family: var(--font-primary) !important;
+  font-size: var(--fs-2xl) !important;
+  font-weight: var(--fw-semibold) !important;
+}
+.h1 {
+  font-family: var(--font-primary) !important;
+  font-size: var(--fs-3xl) !important;
+  font-weight: var(--fw-semibold) !important;
+}
+
+
+@layer components {
+  .input {
+    @apply text-white font-semibold py-2 px-4 rounded;
+  }
+  .label {
+    @apply text-white font-semibold py-2 px-4 rounded;
+  }
+  .bgPrimaryColor {
+    @apply bg-[#0099A7];
+  }
+  .text-primaryColor {
+    @apply text-[#0099A7];
+  }
+  .heading {
+    @apply text-[var(--fs-5xl)] font-[var(--fw-regular)]  leading-[80px] font-[var(--font-primary)];
+  }
+  .p {
+    @apply text-[var(--fs-xl)] font-[var(--fw-light)] leading-[30px] font-[var(--font-secondary)];
+  }
+  .bgThirdColor {
+    @apply bg-[#696984];
+  }
+  .bgFourthColor {
+    @apply bg-[#7FCFD1];
+  }
+  .bgFifthColor {
+    @apply bg-[#DBF1F2];
+  }
+  .subHeadings{
+    @apply text-[var(--fs-xl2)] font-[var(--fw-medium)] leading-[30px] font-[var(--font-primary)];
+  }
+  .textSecondary{
+    @apply text-[#2F327D]
+  }
+  .textThrid{
+    @apply text-[#696984]
+  }
+  .links{
+    @apply text-[var(--fs-lg2)] font-[var(--fw-regular)] leading-[30px] font-[var(--font-primary)];
+  }
+}
