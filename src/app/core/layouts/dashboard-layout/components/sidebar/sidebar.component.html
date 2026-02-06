@@ -1,0 +1,38 @@
+<aside class="flex flex-col h-screen p-6 bg-gray-200 border-r-2 border-gray-300">
+  <!-- Logo Section -->
+  <div class="flex flex-col items-center pb-4 mb-4 border-b border-gray-300">
+    <img src="/assets/Logo.svg" class="w-32" alt="EduNest Logo" />
+    <p class="textThrid text-xs mt-1">Learn. Manage. Grow.</p>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="flex-1 overflow-auto flex flex-col space-y-2">
+    <!-- Home Link -->
+    <span class="dashboard-section-label">Home</span>
+    <app-sidebar-link [route]="'/dashboard'" [label]="'Dashboard'" [icon]="'home'" />
+    <app-sidebar-link [route]="'/calendars'" [label]="'Calendars'" [icon]="'calendar_today'" />
+    <app-sidebar-link [route]="'/discussions'" [label]="'Discussions'" [icon]="'forum'" />
+    <app-sidebar-link [route]="'/live-sessions'" [label]="'Live Sessions'" [icon]="'videocam'" />
+
+    <span class="dashboard-section-label">Management</span>
+    <app-sidebar-link [route]="'/users'" [label]="'Users'" [icon]="'people'" />
+    <app-sidebar-link [route]="'/courses'" [label]="'Courses'" [icon]="'school'" />
+    <app-sidebar-link [route]="'/assignments'" [label]="'Assignments'" [icon]="'assignment'" />
+
+    <span class="dashboard-section-label">Other</span>
+    <app-sidebar-link
+      [route]="'/certificates'"
+      [label]="'Certificates'"
+      [icon]="'card_membership'"
+    />
+    <app-sidebar-link [route]="'/payments'" [label]="'Payments'" [icon]="'payment'" />
+    <app-sidebar-link [route]="'/reports'" [label]="'Reports'" [icon]="'bar_chart'" />
+    <app-sidebar-link [route]="'/settings'" [label]="'Settings'" [icon]="'settings'" />
+  </nav>
+
+  <!-- Bottom / Account Links -->
+  <nav class="mt-auto">
+    <app-sidebar-link [route]="'/help'" [label]="'Help & Center'" [icon]="'help_outline'" />
+    <app-sidebar-link [route]="'/logout'" [label]="'Logout'" [icon]="'logout'" />
+  </nav>
+</aside>

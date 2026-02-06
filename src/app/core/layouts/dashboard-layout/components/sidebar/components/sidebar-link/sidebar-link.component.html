@@ -1,0 +1,13 @@
+<a
+  [routerLink]="route()"
+  routerLinkActive="bg-[#E5F5F8] text-(--color-primary) rounded-md"
+  #rla="routerLinkActive"
+  class="flex items-center px-3 py-2 space-x-3 text-gray-700 hover:bg-gray-200 hover:text-gray-700 hover:rounded-md rounded-md transition-colors"
+>
+  <mat-icon [class]="{ 'text-(--color-primary)!': rla.isActive, 'icon-color': !rla.isActive }">
+    {{ icon() }}
+  </mat-icon>
+  <span [class]="{ 'text-(--color-primary)': rla.isActive, 'text-gray-500': !rla.isActive }">
+    {{ label() }}
+  </span>
+</a>

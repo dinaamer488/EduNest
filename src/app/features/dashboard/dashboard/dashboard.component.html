@@ -1,0 +1,31 @@
+<section>
+  <div class="flex items-center justify-between pb-6">
+    <h1 class="font-medium text-2xl">Dashboard</h1>
+    <button mat-raised-button color="primary">Generate Reports</button>
+  </div>
+  <div class="grid md:grid-cols-3 lg:grid-cols-4 gap-4">
+    <app-statcard [title]="'$128,400.00'" [subtitle]="'Total Revenue'" [nav]="'/payments'">
+      <mat-icon class="text-white!">paid</mat-icon>
+    </app-statcard>
+    <app-statcard [title]="'1,920'" [subtitle]="'Total Transactions'" [nav]="'/payments'">
+      <mat-icon class="text-white!">trending_up</mat-icon>
+    </app-statcard>
+    <app-statcard [title]="'580'" [subtitle]="'Total Courses'" [nav]="'/courses-info'">
+      <mat-icon class="text-white!">menu_book</mat-icon>
+    </app-statcard>
+    <app-statcard [title]="'14,200'" [subtitle]="'Total Students'" [nav]="'/users'">
+      <mat-icon class="text-white!">school</mat-icon>
+    </app-statcard>
+  </div>
+  <div class="grid sm:grid-cols-12 py-6 gap-6">
+    <div class="md:col-span-8 elevate">
+      <app-category-chart />
+    </div>
+    <div class="md:col-span-4 elevate">
+      <app-distribution-chart />
+    </div>
+  </div>
+  <div class="elevate">
+    <app-revenue-chart />
+  </div>
+</section>
